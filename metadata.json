@@ -1,0 +1,5 @@
+{
+  "name": "Rezervační Systém - MVP",
+  "description": "Univerzální rezervační systém pro malé podniky (kadeřnictví, pneuservisy). Obsahuje embedovatelný widget pro zákazníky a administraci pro správu rezervací a služeb.",
+  "requestFramePermissions": []
+}
